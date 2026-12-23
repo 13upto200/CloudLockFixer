@@ -1,5 +1,9 @@
 # Sicherheitsrichtlinie / Security Policy
 
+> **Response times:** This is a small open-source project. All response times named in this repository are goals, not commitments.
+>
+> **Antwortzeiten:** Dies ist ein kleines Open-Source-Projekt. Alle in diesem Repository genannten Antwortzeiten sind Ziele, keine Zusagen.
+
 ## Deutsch
 
 ### Sicherheitslücken melden
@@ -15,7 +19,7 @@ Wenn Sie eine Sicherheitslücke finden, melden Sie diese bitte verantwortungsvol
 1. Öffnen Sie im Repository: `Security` → `Advisories` → `New`
 2. Tragen Sie Titel, Beschreibung, Schweregrad und betroffene Versionen ein
 3. Reichen Sie die Meldung privat ein
-4. Alternativ können Sie Sicherheitsbedenken per E-Mail an `security@ellmos.ai`, `lukas@open-bricks.org`, `support@lukasgeiger.com` oder `info@file-bricks.org` senden.
+4. Alternativ können Sie Sicherheitsbedenken per E-Mail an `kontakt@lukas-geiger-ai.de` senden.
 
 ### Unterstützte Versionen / Supported Versions
 
@@ -65,7 +69,7 @@ If you find a security vulnerability, please report it responsibly:
 1. Open: `Security` → `Advisories` → `New`
 2. Fill in the title, description, severity, and affected versions
 3. Submit the report privately
-4. Alternatively, email security concerns directly to `security@ellmos.ai`, `lukas@open-bricks.org`, `support@lukasgeiger.com`, or `info@file-bricks.org`.
+4. Alternatively, email security concerns directly to `kontakt@lukas-geiger-ai.de`.
 
 ### Supported Versions
 

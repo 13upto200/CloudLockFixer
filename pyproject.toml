@@ -8,10 +8,10 @@ version = "0.2.3"
 description = "Windows tray and CLI tool for delayed rename, move and delete operations in cloud-sync folders"
 readme = "README.md"
 authors = [
-    { name = "file-bricks", email = "info@file-bricks.org" }
+    { name = "file-bricks", email = "kontakt@lukas-geiger-ai.de" }
 ]
 maintainers = [
-    { name = "open-bricks maintainers", email = "maintainers@open-bricks.org" }
+    { name = "open-bricks maintainers", email = "kontakt@lukas-geiger-ai.de" }
 ]
 license = { text = "MIT" }
 license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_LICENSES.md", "THIRD_PARTY_LICENSES.txt"]

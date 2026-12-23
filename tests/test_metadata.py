@@ -28,7 +28,7 @@ def test_pyproject_pep621_metadata() -> None:
 
     maintainers = project.get("maintainers", [])
     assert any(m.get("name") == "open-bricks maintainers" for m in maintainers)
-    assert any(m.get("email") == "maintainers@open-bricks.org" for m in maintainers)
+    assert any(m.get("email") == "kontakt@lukas-geiger-ai.de" for m in maintainers)
 
     classifiers = project.get("classifiers", [])
     required_classifiers = [
@@ -93,10 +93,7 @@ def test_security_policy_and_offline_invariants() -> None:
 
     assert "## Deutsch" in sec_text
     assert "## English" in sec_text
-    assert "security@ellmos.ai" in sec_text
-    assert "lukas@open-bricks.org" in sec_text
-    assert "support@lukasgeiger.com" in sec_text
-    assert "info@file-bricks.org" in sec_text
+    assert "kontakt@lukas-geiger-ai.de" in sec_text
     assert "https://github.com/file-bricks/CloudLockFixer/security/advisories/new" in sec_text
     assert "Zero-Egress" in sec_text
     assert "Local-First" in sec_text

@@ -320,7 +320,7 @@ sequenceDiagram
 | `INV-TRIM-07` | Defensives Quellen- & Attribut-Handling | Schreibschutz-Attribute werden vor dem Löschen defensiv entfernt; reine Groß-/Kleinschreibungs-Umbenennungen werden sicher ausgeführt. | **Dateisystem-Sauberkeit:** Schützt vor gesperrten Read-Only-Überresten und inkonsistenten Zwischenzuständen. |
 | `INV-PLAT-08` | Plattformübergreifendes Fundament | Plattformübergreifende Abstraktionen und Autostart-Unterstützung für Windows, Linux (XDG Autostart) und macOS (LaunchAgents). | **Plattform-Parität:** Der Kern läuft identisch auf allen modernen Desktop-Betriebssystemen. |
 | `INV-DOCS-09` | 1:1 Bilinguale Dokumentation | Symmetrische 18-Punkte-Dokumentationsparität zwischen Englisch (`README.md`) und Deutsch (`README.de.md`) mit `llms.txt`. | **Architektonische Transparenz:** Vollständige Leitfäden für menschliche Entwickler und autonome KI-Coding-Agenten. |
-| `INV-SLA-10` | Open-Source-Governance & SLA | MIT-Lizenz, öffentlicher GitHub-Issue-Tracker und verbindliche Sicherheits-SLA. | **Sicherheitsversprechen:** 48-Stunden Reaktions-SLA und 5-Werktage Triage-Zusage gemäß `SECURITY.md`. |
+| `INV-SLA-10` | Open-Source-Governance & SLA | MIT-Lizenz, öffentlicher GitHub-Issue-Tracker und angestrebte Sicherheits-SLA. | **Sicherheitsversprechen:** 48-Stunden Reaktions-SLA und 5-Werktage Triage-Zusage gemäß `SECURITY.md`. |
 
 ---
 

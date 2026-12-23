@@ -567,7 +567,7 @@ CloudLockFixer integrates into the **file-bricks** and **open-bricks** desktop a
 CloudLockFixer operates under strict security and privacy guarantees:
 - **100% Local-First & Zero-Egress:** The tool performs no telemetry, analytics, or outbound internet communication. Details: [`PRIVACY_POLICY.md`](PRIVACY_POLICY.md).
 - **Cryptographic Verification:** SHA-256 verification ensures that files are never lost during copy+delete fallbacks.
-- **Vulnerability SLA:** Coordinated vulnerability disclosure with a committed 48-hour initial response and 5-business-day triage SLA detailed in [`SECURITY.md`](SECURITY.md).
+- **Vulnerability SLA:** Coordinated vulnerability disclosure with a targeted 48-hour initial response and 5-business-day triage SLA detailed in [`SECURITY.md`](SECURITY.md).
 - **Support & Troubleshooting:** Issue reporting guidelines and contact channels are detailed in [`SUPPORT.md`](SUPPORT.md).
 - **Contributing Guidelines:** Community development workflows, Plan D canonical local clone procedures, and invariant checklists are detailed in [`CONTRIBUTING.md`](CONTRIBUTING.md).
 - **Windows Store & Packaging:** Preparation guide and metadata for Microsoft Store submission are documented in [`WINDOWS_STORE_PREP.md`](WINDOWS_STORE_PREP.md) and [`STORE_LISTING.md`](STORE_LISTING.md).
