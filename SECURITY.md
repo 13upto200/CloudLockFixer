@@ -50,7 +50,7 @@ Sync-Clients. Sicherheitsrelevant sind insbesondere:
 
 ### Reaktionszeit
 
-Sicherheitsrelevante Meldungen werden innerhalb von 48 Stunden gesichtet, mit einer formalen Eingangsbestätigung beantwortet und innerhalb von 5 Werktagen einer verbindlichen Triage unterzogen. Bitte geben Sie ausreichend Zeit zur Behebung, bevor Sie Details öffentlich machen.
+Ziel ist, sicherheitsrelevante Meldungen innerhalb von 48 Stunden zu sichten und zu bestätigen und innerhalb von 5 Werktagen einzuordnen. Bitte geben Sie ausreichend Zeit zur Behebung, bevor Sie Details öffentlich machen.
 
 ---
 
@@ -100,4 +100,4 @@ clients. Security-relevant areas include:
 
 ### Response Time
 
-Security-relevant reports are acknowledged within 48 hours and prioritized for rapid resolution with a formal triage commitment within 5 business days. Please allow reasonable time before public disclosure.
+The goal is to acknowledge security-relevant reports within 48 hours and to triage them within 5 business days. Please allow reasonable time before public disclosure.

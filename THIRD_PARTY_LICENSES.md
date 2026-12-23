@@ -74,7 +74,7 @@ The following tools are utilized strictly for local development, code quality en
 | `INV-TRIM-07` | Defensive Source & Read-Only Handling | Automatic clearing of read-only flags prior to deletion; case-only renames preserved on case-insensitive filesystems. | `tests/test_audit_fixes.py` & `tests/test_operations.py` |
 | `INV-PLAT-08` | Cross-Platform Foundation | Cross-platform abstractions and autostart support across Windows, Linux, and macOS. | `tests/test_providers_cross_platform.py` & `tests/source_platform_smoke.py` |
 | `INV-DOCS-09` | 1:1 Bilingual Documentation | Symmetrical 18-point documentation parity across English (`README.md`) and German (`README.de.md`) backed by `llms.txt`. | `tests/test_metadata.py` |
-| `INV-SLA-10` | Open Source Governance & SLA | MIT License, public GitHub issue tracker, and committed 48h initial response / 5d triage security SLA. | `SECURITY.md` & `tests/test_security_license_contract.py` |
+| `INV-SLA-10` | Open Source Governance & SLA | MIT License, public GitHub issue tracker, and targeted 48h initial response / 5d triage security SLA. | `SECURITY.md` & `tests/test_security_license_contract.py` |
 
 ---
 

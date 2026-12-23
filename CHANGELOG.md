@@ -56,7 +56,7 @@ Format basiert auf [Keep a Changelog](https://keepachangelog.com/de/1.1.0/).
 
 ### Repository-Hygiene, CI-Matrix-Härtung, PEP 621 Metadaten & Governance-Vertragstest-Erweiterung (Pfad A) (2026-10-30)
 - **CI-Matrix-Härtung:** `.github/workflows/tests.yml` (`tests-linux` Job) um Python 3.13 Matrix (`["3.12", "3.13"]`) erweitert; `.github/workflows/source-platform-smoke.yml` um Matrix-Strategie (`os: [ubuntu-latest, macos-latest]`, `python-version: ["3.11", "3.12"]`) gehärtet unter strikter Wahrung von Concurrency (`cancel-in-progress: true`) und expliziten Timeouts.
-- **PEP 621 Metadaten:** `pyproject.toml` um `maintainers` (`open-bricks maintainers <frühere Kontaktadresse>`) und Sprachklassifikatoren (`Natural Language :: German/English/Spanish`) erweitert.
+- **PEP 621 Metadaten:** `pyproject.toml` um `maintainers` (`open-bricks maintainers <maintainers@open-bricks.org>`) und Sprachklassifikatoren (`Natural Language :: German/English/Spanish`) erweitert.
 - **Vertragstest-Erweiterung (tests/test_metadata.py):** Neue Tests `test_all_ten_governance_invariants_enumerated_and_verified` und `test_platform_test_execution_split`. Schließt die in `ISSUES-KNOWN.txt` vermerkte Prüflücke durch lückenlose Zähler- und Inhaltsprüfung aller 10 Governance-Invarianten (`INV-LOCAL-01` bis `INV-SLA-10`) über `README.md`, `README.de.md`, `README.es.md`, `MARKETING-LOG.txt` und `THIRD_PARTY_LICENSES.md`.
 - **Testsuite & Badge-Synchronisation:** Test-Suite von 383 auf 385 gesammelte Items erweitert (381 bestanden, 4 Plattform-Skips unter unprivilegiertem Windows, 100% grün auf Linux CI). Pytest-Status-Badges in allen 3 READMEs auf `tests-385 passed | 100%` synchronisiert.
 - **Version-Freeze-Disziplin:** Version `0.2.3` per `T-20260920-167562623` unverändert beibehalten.
@@ -136,7 +136,7 @@ Format basiert auf [Keep a Changelog](https://keepachangelog.com/de/1.1.0/).
   * `models.py`: `Task.from_dict` fängt `chain=None` und nicht-dictionarische Elemente defensiv ab. `Queue.load` parst Tasks einzeln und verhindert, dass ein isolierter korrupter Task-Eintrag die gesamte `queue.json` verwirft. `parse_txt_line` weist `.` / `./` / `.\\` als Quelle oder Ziel für `move`-Operationen mit `ValueError` ab.
   * `cli.py`: `clf add --move` validiert Quelle und Ziel gegen Arbeitsverzeichnisbezeichner (`.`, `./`, `.\\`) mit Exit-Code 2.
   * `ops.py`: `_payload_signature` bezieht Verzeichnisstrukturen (inklusive leerer Ordner) ein (`D:<relpath>\0`). `_do_move` erkennt und finalisiert unterbrochene Case-Renames aus vorangegangenen `.clf_tmp_*`-Zwischenschritten und behandelt gebrochene Symlinks resilient.
-- The verification contract reflects the current unreleased source state: 444 passing tests.
+- The verification contract reflects the current unreleased source state: 443 passing tests.
 
 ## [0.2.3] - 2026-09-10
 
@@ -293,7 +293,7 @@ Format basiert auf [Keep a Changelog](https://keepachangelog.com/de/1.1.0/).
 ### Technische Hygiene & CI-Härtung (Pfad A) (2026-08-24)
 - **CI-Matrix & Concurrency-Härtung:** GitHub Actions CI-Workflows (`.github/workflows/tests.yml` und `.github/workflows/source-platform-smoke.yml`) um Concurrency-Steuerung (`cancel-in-progress: true`), standardisierte Actions (`actions/checkout@v4`, `actions/setup-python@v5`), Python 3.10-3.13 Matrix und `ruff check .` Lint-Gate erweitert.
 - **PEP 621 Standard Classifiers & URLs:** `pyproject.toml` um standardisierte Keywords, `[tool.ruff.lint]` und vollständige `[project.urls]` (Homepage, Documentation, Repository, Bug Tracker, Changelog, Security Policy, Parent Org, Umbrella Ecosystem) gehärtet.
-- **Sicherheitsrichtlinie (SECURITY.md):** Doppelten Header-Block bereinigt, direkten Dachverband-Sicherheitskontakt `frühere Kontaktadresse` neben `frühere Kontaktadresse` verankert, direkten GitHub Security Advisories Link ergänzt und Zero-Egress-/Local-First-Invarianten bekräftigt.
+- **Sicherheitsrichtlinie (SECURITY.md):** Doppelten Header-Block bereinigt, direkten Dachverband-Sicherheitskontakt `lukas@open-bricks.org` neben `security@ellmos.ai`, `support@lukasgeiger.com` und `info@file-bricks.org` verankert, direkten GitHub Security Advisories Link ergänzt und Zero-Egress-/Local-First-Invarianten bekräftigt.
 - **Automatisierte Metadaten- & Invarianten-Vertragstestsuite:** Neue Testsuite in `tests/test_metadata.py` mit 8 Contract-Tests implementiert (PEP 621 Metadaten, URLs, Sicherheitsrichtlinie, CI Matrix & Concurrency, Zero-Egress/Offline Standardbibliotheks-Hermetizität, zweisprachige README-Parität, llms.txt Integrität, Versions-Parität).
 - **Badges & Doku-Synchronisation:** `README.md`, `README.de.md` und `llms.txt` auf Python 3.10-3.13, CI-Status, Security-Policy und 199 verifizierte Tests synchronisiert.
 - 199/199 verifizierte Pytest-Tests (100% grün).
