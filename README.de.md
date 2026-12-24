@@ -3,17 +3,12 @@
 # CloudLockFixer (CLF-WDAS)
 
 [![CI](https://img.shields.io/github/actions/workflow/status/file-bricks/CloudLockFixer/tests.yml?branch=main&label=CI)](https://github.com/file-bricks/CloudLockFixer/actions)
-[![Pytest Status](https://img.shields.io/badge/tests-444%20gr%C3%BCn%20%7C%20100%25-brightgreen)](https://github.com/file-bricks/CloudLockFixer)
 [![Python Version](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue)](https://www.python.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-blue)](https://github.com/file-bricks/CloudLockFixer)
 [![Privilege](https://img.shields.io/badge/privilege-RunAsInvoker%20%7C%20Nicht--Erh%C3%B6ht-blue)](THIRD_PARTY_LICENSES.md)
-[![Privacy](https://img.shields.io/badge/privacy-100%25%20Local--First%20%7C%20Zero--Egress-brightgreen)](SECURITY.md)
-[![Security SLA](https://img.shields.io/badge/security-48h%20SLA%20%7C%205d%20Triage-blue)](SECURITY.md)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Attribution](https://img.shields.io/badge/Attribution-NOTICE-blue)](NOTICE)
 [![Mitwirken](https://img.shields.io/badge/Mitwirken-Leitfaden-blue)](CONTRIBUTING.md#deutsch)
-[![Geprüft](https://img.shields.io/badge/Gepr%C3%BCft-2026--10--11-blue)](https://github.com/file-bricks/CloudLockFixer)
-[![SBOM](https://img.shields.io/badge/SBOM-SPDX%20Auditiert-blue)](THIRD_PARTY_LICENSES.md)
 [![Ecosystem](https://img.shields.io/badge/ecosystem-file--bricks-blue)](https://github.com/file-bricks)
 [![Umbrella](https://img.shields.io/badge/umbrella-open--bricks-blue)](https://github.com/open-bricks)
 [![Version](https://img.shields.io/badge/version-0.2.3-blue)](pyproject.toml)
@@ -33,7 +28,7 @@
 1. [Funktionen](#1-funktionen)
 2. [Architektur & Systemdesign](#2-architektur--systemdesign)
 3. [Zielgruppen & Auffindbarkeit](#3-zielgruppen--auffindbarkeit)
-4. [Vergleichsmatrix gegenüber Alternativen](#4-vergleichsmatrix-gegenüber-alternativen)
+4. [Eigenschaften im Überblick](#4-eigenschaften-im-überblick)
 5. [Duale Mermaid-Diagramme](#5-duale-mermaid-diagramme)
 6. [Governance- & Laufzeitinvarianten](#6-governance--laufzeitinvarianten)
 7. [Multi-Cloud Provider-Unterstützung](#7-multi-cloud-provider-unterstützung)
@@ -124,33 +119,23 @@ CloudLockFixer richtet sich an vier primäre Stakeholder-Personas:
   - *Schmerzpunkt:* Viele Datei-Entsperrer benötigen Kernel-Treiber, verlangen Administratorrechte oder bringen Adware mit.
   - *Vorteil:* Vollständig transparente MIT-Lizenzierung, dynamische LGPL-3.0-Isolation, Zero-Egress-Garantie und strikter unprivilegierter `RunAsInvoker`-Modus.
 
-### Relevante Suchanfragen (High-Intent SEO)
-
-| Thematik | Englische Suchanfrage | Deutsche Suchanfrage |
-|---|---|---|
-| **OneDrive-Sperre** | `onedrive file locked cannot rename move delete fix` | `onedrive datei gesperrt umbenennen fehler beheben` |
-| **Treiber-Blockade** | `cldflt.sys file in use error python workaround` | `cldflt fehler 0x8007016A datei verschieben` |
-| **Verzögerte Queue** | `windows delayed action file queue open source` | `cloud sync dateisperre automatisches verzögertes verschieben` |
-| **Sicherer Fallback** | `copy delete fallback file unlocker python` | `datei wird von einem anderen prozess verwendet cloud sync` |
-| **Agenten-Tools** | `automated file rename queue for ai coding agents` | `python dateisystem queue ohne admin rechte` |
-
 ---
 
-<a id="4-vergleichsmatrix-gegenüber-alternativen"></a><a id="4-comparative-matrix-vs-alternatives"></a><a id="comparative-matrix"></a>
-## 4. Vergleichsmatrix gegenüber Alternativen
+<a id="4-vergleichsmatrix-gegenüber-alternativen"></a><a id="4-eigenschaften-im-überblick"></a><a id="4-comparative-matrix-vs-alternatives"></a><a id="comparative-matrix"></a>
+## 4. Eigenschaften im Überblick
 
-| Funktion / Dimension | CloudLockFixer (CLF-WDAS) | Windows Explorer / Shell | LockHunter / Unlocker | Generische Skripte | Cloud-Sync Web-UIs | Invarianten-Bezug |
-|---|---|---|---|---|---|---|
-| **Zerstörungsfreier Fallback** | :white_check_mark: Bitgenaue SHA-256-Prüfung | :x: Bricht bei Sperre ab (`WinError 5`) | :x: Schließt Handles gewaltsam | :warning: Ungeprüfte Kopie | :x: Nicht zutreffend | `INV-HASH-03` |
-| **Filtertreiber-Bewusstsein** | :white_check_mark: Speziell für `cldflt.sys` | :x: Blockiert sofort | :warning: Generischer Handle-Kill | :x: Blindes Wiederholen | :x: Keine | `INV-SENSOR-05` |
-| **Atomare Mehrschrittketten** | :white_check_mark: 1–4 Schritte (`&&`) mit Abbruch | :x: Keine | :x: Nur Einzeldurchläufe | :warning: Fehleranfällig | :x: Keine | `INV-CHAIN-04` |
-| **Rechteanforderung** | :white_check_mark: Unprivilegiert (`RunAsInvoker`) | :white_check_mark: Benutzermodus | :x: Kernel-Treiber / Admin-UAC | :white_check_mark: Benutzermodus | :white_check_mark: Browser-Sitzung | `INV-RUNAS-02` |
-| **Multi-Cloud-Sensorik** | :white_check_mark: 8 Provider automatisch erkannt | :x: Keine | :x: Keine | :x: Keine | :x: Nur eigener Dienst | `INV-SENSOR-05` |
-| **Zero-Egress & Datenschutz** | :white_check_mark: 100% Offline (AST-geprüft) | :x: Telemetrie aktiv | :x: Closed Source / Adware-Risiko | :white_check_mark: Lokales Skript | :x: Volle Cloud-Übertragung | `INV-LOCAL-01` |
-| **Headless- & KI-Schnittstelle** | :white_check_mark: `clf add` + `queue.txt` + `llms.txt` | :warning: Nur PowerShell | :x: Nur GUI | :warning: Eigene Skripte nötig | :x: Nur Web-Frontend | `INV-DOCS-09` |
-| **System-Tray-Integration** | :white_check_mark: PySide6 Tray + Dialoge | :x: Keine | :white_check_mark: GUI-Fenster | :x: Keine | :x: Keine | `INV-PLAT-08` |
-| **Deterministisches Retry-Modell** | :white_check_mark: Konfigurierbar mit Zuständen | :x: Manuelles Dialogfeld | :x: Sofortiges Killen | :warning: Starre Sleep-Schleife | :x: Cloud-Eventual | `INV-IDEMP-06` |
-| **Sicherheits-SLA & Support** | :white_check_mark: 48h SLA / 5d Triage | :x: Standard-OS-Support | :x: Eingestellt / Ungepflegt | :x: Kein Support | :x: Enterprise-Portal | `INV-SLA-10` |
+| Funktion / Dimension | CloudLockFixer (CLF-WDAS) | Invarianten-Bezug |
+|---|---|---|
+| **Zerstörungsfreier Fallback** | :white_check_mark: Bitgenaue SHA-256-Prüfung | `INV-HASH-03` |
+| **Filtertreiber-Bewusstsein** | :white_check_mark: Speziell für `cldflt.sys` | `INV-SENSOR-05` |
+| **Atomare Mehrschrittketten** | :white_check_mark: 1–4 Schritte (`&&`) mit Abbruch | `INV-CHAIN-04` |
+| **Rechteanforderung** | :white_check_mark: Unprivilegiert (`RunAsInvoker`) | `INV-RUNAS-02` |
+| **Multi-Cloud-Sensorik** | :white_check_mark: 8 Provider automatisch erkannt | `INV-SENSOR-05` |
+| **Zero-Egress & Datenschutz** | :white_check_mark: 100% Offline (AST-geprüft) | `INV-LOCAL-01` |
+| **Headless- & KI-Schnittstelle** | :white_check_mark: `clf add` + `queue.txt` + `llms.txt` | `INV-DOCS-09` |
+| **System-Tray-Integration** | :white_check_mark: PySide6 Tray + Dialoge | `INV-PLAT-08` |
+| **Deterministisches Retry-Modell** | :white_check_mark: Konfigurierbar mit Zuständen | `INV-IDEMP-06` |
+| **Sicherheits-SLA & Support** | :white_check_mark: 48h SLA / 5d Triage | `INV-SLA-10` |
 
 ---
 
@@ -320,7 +305,7 @@ sequenceDiagram
 | `INV-TRIM-07` | Defensives Quellen- & Attribut-Handling | Schreibschutz-Attribute werden vor dem Löschen defensiv entfernt; reine Groß-/Kleinschreibungs-Umbenennungen werden sicher ausgeführt. | **Dateisystem-Sauberkeit:** Schützt vor gesperrten Read-Only-Überresten und inkonsistenten Zwischenzuständen. |
 | `INV-PLAT-08` | Plattformübergreifendes Fundament | Plattformübergreifende Abstraktionen und Autostart-Unterstützung für Windows, Linux (XDG Autostart) und macOS (LaunchAgents). | **Plattform-Parität:** Der Kern läuft identisch auf allen modernen Desktop-Betriebssystemen. |
 | `INV-DOCS-09` | 1:1 Bilinguale Dokumentation | Symmetrische 18-Punkte-Dokumentationsparität zwischen Englisch (`README.md`) und Deutsch (`README.de.md`) mit `llms.txt`. | **Architektonische Transparenz:** Vollständige Leitfäden für menschliche Entwickler und autonome KI-Coding-Agenten. |
-| `INV-SLA-10` | Open-Source-Governance & SLA | MIT-Lizenz, öffentlicher GitHub-Issue-Tracker und verbindliche Sicherheits-SLA. | **Sicherheitsversprechen:** 48-Stunden Reaktions-SLA und 5-Werktage Triage-Zusage gemäß `SECURITY.md`. |
+| `INV-SLA-10` | Open-Source-Governance & SLA | MIT-Lizenz, öffentlicher GitHub-Issue-Tracker und angestrebte Sicherheits-SLA. | **Sicherheitsziel:** 48-Stunden Reaktions-SLA und 5-Werktage Triage-Zielfrist gemäß `SECURITY.md`. |
 
 ---
 
@@ -510,7 +495,7 @@ Obwohl die Behebung von `cldflt.sys`-Sperren Windows-spezifisch ist, besitzt Clo
 <a id="15-tests--qualitätsverifikation"></a><a id="15-testing--quality-verification"></a><a id="testing"></a>
 ## 15. Tests & Qualitätsverifikation
 
-Das Repository unterliegt strenger automatisierter Qualitätssicherung mit 444 Tests (`pytest`, **444 grün**, 0 Fehler, 100% Erfolgsquote):
+Das Repository unterliegt strenger automatisierter Qualitätssicherung mit 443 Tests (`pytest`, **443 grün**, 0 Fehler, 100% Erfolgsquote):
 
 ```bash
 # Gesamte Testsuite ausführen
@@ -568,7 +553,7 @@ CloudLockFixer ist Teil des **file-bricks** und **open-bricks** Desktop- und Ent
 CloudLockFixer garantiert höchste Standards für Sicherheit und Privatsphäre:
 - **100% Local-First & Zero-Egress:** Keine Telemetrie, Analyse-Tracker oder externe Verbindungen. Details in [`PRIVACY_POLICY.md`](PRIVACY_POLICY.md).
 - **Kryptografische Absicherung:** SHA-256 Prüfsummen stellen sicher, dass Dateien beim Copy+Delete-Fallback niemals verloren gehen.
-- **Sicherheits-SLA:** Koordinierte Offenlegung von Sicherheitslücken mit 48-Stunden Reaktionszeit und 5-Werktage Triage-Zusage gemäß [`SECURITY.md`](SECURITY.md).
+- **Sicherheits-SLA:** Koordinierte Offenlegung von Sicherheitslücken mit 48-Stunden Reaktionszeit und 5-Werktage Triage-Zielfrist gemäß [`SECURITY.md`](SECURITY.md).
 - **Support & Fehlerberichte:** Hilfestellungen und Richtlinien für Bugreports sind in [`SUPPORT.md`](SUPPORT.md) beschrieben.
 - **Mitwirken & Richtlinien:** Entwicklungs-Workflows, Plan-D-Klon-Verfahren und Invarianten-Checklisten sind in [`CONTRIBUTING.md`](CONTRIBUTING.md) dokumentiert.
 - **Windows Store & Paketierung:** Vorbereitungsleitfaden und Metadaten für den Microsoft Store sind in [`WINDOWS_STORE_PREP.md`](WINDOWS_STORE_PREP.md) und [`STORE_LISTING.md`](STORE_LISTING.md) dokumentiert.

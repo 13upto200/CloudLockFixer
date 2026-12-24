@@ -1,5 +1,9 @@
 # Sicherheitsrichtlinie / Security Policy
 
+> **Response times:** This is a small open-source project. All response times named in this repository are goals, not commitments.
+>
+> **Antwortzeiten:** Dies ist ein kleines Open-Source-Projekt. Alle in diesem Repository genannten Antwortzeiten sind Ziele, keine Zusagen.
+
 ## Deutsch
 
 ### Sicherheitslücken melden
@@ -15,7 +19,7 @@ Wenn Sie eine Sicherheitslücke finden, melden Sie diese bitte verantwortungsvol
 1. Öffnen Sie im Repository: `Security` → `Advisories` → `New`
 2. Tragen Sie Titel, Beschreibung, Schweregrad und betroffene Versionen ein
 3. Reichen Sie die Meldung privat ein
-4. Alternativ können Sie Sicherheitsbedenken per E-Mail an `security@ellmos.ai`, `lukas@open-bricks.org`, `support@lukasgeiger.com` oder `info@file-bricks.org` senden.
+4. Alternativ können Sie Sicherheitsbedenken per E-Mail an `kontakt@lukas-geiger-ai.de` senden.
 
 ### Unterstützte Versionen / Supported Versions
 
@@ -46,7 +50,7 @@ Sync-Clients. Sicherheitsrelevant sind insbesondere:
 
 ### Reaktionszeit
 
-Sicherheitsrelevante Meldungen werden innerhalb von 48 Stunden gesichtet, mit einer formalen Eingangsbestätigung beantwortet und innerhalb von 5 Werktagen einer verbindlichen Triage unterzogen. Bitte geben Sie ausreichend Zeit zur Behebung, bevor Sie Details öffentlich machen.
+Ziel ist, sicherheitsrelevante Meldungen innerhalb von 48 Stunden zu sichten und zu bestätigen und innerhalb von 5 Werktagen einzuordnen. Bitte geben Sie ausreichend Zeit zur Behebung, bevor Sie Details öffentlich machen.
 
 ---
 
@@ -65,7 +69,7 @@ If you find a security vulnerability, please report it responsibly:
 1. Open: `Security` → `Advisories` → `New`
 2. Fill in the title, description, severity, and affected versions
 3. Submit the report privately
-4. Alternatively, email security concerns directly to `security@ellmos.ai`, `lukas@open-bricks.org`, `support@lukasgeiger.com`, or `info@file-bricks.org`.
+4. Alternatively, email security concerns directly to `kontakt@lukas-geiger-ai.de`.
 
 ### Supported Versions
 
@@ -96,4 +100,4 @@ clients. Security-relevant areas include:
 
 ### Response Time
 
-Security-relevant reports are acknowledged within 48 hours and prioritized for rapid resolution with a formal triage commitment within 5 business days. Please allow reasonable time before public disclosure.
+The goal is to acknowledge security-relevant reports within 48 hours and to triage them within 5 business days. Please allow reasonable time before public disclosure.

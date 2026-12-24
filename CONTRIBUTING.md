@@ -22,7 +22,7 @@ Every contribution must strictly preserve our 10 foundational system and operati
 - **Virtual Mount Guard (`INV-PROV-07`)**: Distinguishes between folder mounts (OneDrive, Dropbox) and virtual-drive mounts (Google Drive, pCloud); never pauses virtual mounts.
 - **Multi-Host Conflict Defense (`INV-CONF-08`)**: Strict `.gitignore` blocking of cloud sync conflict copies (`*-conflict-*`, `* (Kopie)*`) and multi-agent coordination locks (`LOCK.*`).
 - **Deterministic CI Guardrails (`INV-CI-09`)**: Multi-OS test matrix with deterministic timeout bounds (`15m` / `10m` / `5m`), compileall bytecode verification, and concurrency cancel-in-progress.
-- **Bilingual Security SLA & Compliance (`INV-SLA-10`)**: Immutable Level 1 SBOM transparency, statutory disclaimer under § 521 BGB, and a binding 48h Security Response SLA.
+- **Bilingual Security SLA & Compliance (`INV-SLA-10`)**: Immutable Level 1 SBOM transparency, statutory disclaimer under § 521 BGB, and a targeted 48h Security Response SLA.
 
 ### 2. Local Development & Setup
 
@@ -76,7 +76,7 @@ Before submitting any Pull Request or pushing changes, verify that all four qual
 
 ### 5. Reporting Security Vulnerabilities
 
-Please do not open public GitHub issues for security vulnerabilities. Instead, refer to our [Security Policy](SECURITY.md) and report via `security@open-bricks.org` or `security@file-bricks.org` in accordance with our binding 48-hour response SLA.
+Please do not open public GitHub issues for security vulnerabilities. Instead, refer to our [Security Policy](SECURITY.md) and report via `kontakt@lukas-geiger-ai.de` in accordance with our targeted 48-hour response SLA.
 
 ### 6. Statutory Disclaimer (§ 521 BGB)
 
@@ -100,7 +100,7 @@ Jeder Beitrag muss unsere 10 grundlegenden System- und Betriebsinvarianten wahre
 - **Virtueller Mount-Wächter (`INV-PROV-07`)**: Unterscheidet zwischen Ordner-Mounts (OneDrive, Dropbox) und virtuellen Laufwerken (Google Drive, pCloud); pausiert virtuelle Mounts niemals.
 - **Multi-Host-Konfliktabwehr (`INV-CONF-08`)**: Strikte `.gitignore`-Blockierung von Cloud-Sync-Konfliktdateien (`*-conflict-*`, `* (Kopie)*`) und Multi-Agenten-Sperren (`LOCK.*`).
 - **Deterministische CI-Leitplanken (`INV-CI-09`)**: Multi-OS-Testmatrix mit deterministischen Timeouts (`15m` / `10m` / `5m`), Bytecode-Kompilierung (`compileall`) und Concurrency Cancel-in-Progress.
-- **Bilinguale Sicherheits-SLA & Compliance (`INV-SLA-10`)**: Vollständige Level 1 SBOM-Transparenz, gesetzlicher Haftungsausschluss gem. § 521 BGB und verbindliche 48h Security Response SLA.
+- **Bilinguale Sicherheits-SLA & Compliance (`INV-SLA-10`)**: Vollständige Level 1 SBOM-Transparenz, gesetzlicher Haftungsausschluss gem. § 521 BGB und angestrebte 48h Security Response SLA.
 
 ### 2. Lokale Entwicklung & Einrichtung
 
@@ -154,7 +154,7 @@ Vor jedem Pull Request oder Push müssen alle vier Qualitätsprüfungen fehlerfr
 
 ### 5. Melden von Sicherheitslücken
 
-Bitte öffnen Sie keine öffentlichen GitHub Issues für Sicherheitslücken. Wenden Sie sich gemäß unserer [Sicherheitsrichtlinie](SECURITY.md) an `security@open-bricks.org` oder `security@file-bricks.org` für eine Rückmeldung innerhalb unserer verbindlichen 48-Stunden-SLA.
+Bitte öffnen Sie keine öffentlichen GitHub Issues für Sicherheitslücken. Wenden Sie sich gemäß unserer [Sicherheitsrichtlinie](SECURITY.md) an `kontakt@lukas-geiger-ai.de` für eine Rückmeldung innerhalb unserer angestrebten 48-Stunden-SLA.
 
 ### 6. Gesetzlicher Haftungsausschluss (§ 521 BGB)
 

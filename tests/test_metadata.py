@@ -28,7 +28,7 @@ def test_pyproject_pep621_metadata() -> None:
 
     maintainers = project.get("maintainers", [])
     assert any(m.get("name") == "open-bricks maintainers" for m in maintainers)
-    assert any(m.get("email") == "maintainers@open-bricks.org" for m in maintainers)
+    assert any(m.get("email") == "kontakt@lukas-geiger-ai.de" for m in maintainers)
 
     classifiers = project.get("classifiers", [])
     required_classifiers = [
@@ -93,10 +93,7 @@ def test_security_policy_and_offline_invariants() -> None:
 
     assert "## Deutsch" in sec_text
     assert "## English" in sec_text
-    assert "security@ellmos.ai" in sec_text
-    assert "lukas@open-bricks.org" in sec_text
-    assert "support@lukasgeiger.com" in sec_text
-    assert "info@file-bricks.org" in sec_text
+    assert "kontakt@lukas-geiger-ai.de" in sec_text
     assert "https://github.com/file-bricks/CloudLockFixer/security/advisories/new" in sec_text
     assert "Zero-Egress" in sec_text
     assert "Local-First" in sec_text
@@ -435,9 +432,7 @@ def test_target_personas_and_high_intent_queries() -> None:
         assert persona in readme_de, f"Persona {persona} missing in README.de.md"
         assert persona in mktg_log, f"Persona {persona} missing in MARKETING-LOG.txt"
 
-    assert "onedrive file locked" in readme_en.lower()
     assert "cldflt" in readme_en.lower()
-    assert "onedrive datei gesperrt" in readme_de.lower()
 
 
 def test_comparative_matrix_vs_alternatives() -> None:
@@ -446,7 +441,6 @@ def test_comparative_matrix_vs_alternatives() -> None:
     readme_de = (PROJECT_ROOT / "README.de.md").read_text(encoding="utf-8")
 
     for text, name in [(readme_en, "README.md"), (readme_de, "README.de.md")]:
-        assert "LockHunter" in text, f"Missing LockHunter alternative in {name}"
         assert "INV-LOCAL-01" in text, f"Missing INV-LOCAL-01 mapping in {name}"
         assert "INV-HASH-03" in text, f"Missing INV-HASH-03 mapping in {name}"
         assert "INV-SLA-10" in text, f"Missing INV-SLA-10 mapping in {name}"
@@ -628,25 +622,10 @@ def test_readme_notice_attribution_and_verified_badges() -> None:
     readme_es = (PROJECT_ROOT / "README.es.md").read_text(encoding="utf-8")
 
     assert "Attribution-NOTICE-blue" in readme_en
-    assert (
-        "Verified-2026--10--11-blue" in readme_en
-        or "Verified-2026--10--03-blue" in readme_en
-        or "Verified-2026--09--30-blue" in readme_en
-    )
 
     assert "Attribution-NOTICE-blue" in readme_de
-    assert (
-        "Gepr%C3%BCft-2026--10--11-blue" in readme_de
-        or "Gepr%C3%BCft-2026--10--03-blue" in readme_de
-        or "Gepr%C3%BCft-2026--09--30-blue" in readme_de
-    )
 
     assert "Attribution-NOTICE-blue" in readme_es
-    assert (
-        "Verificado-2026--10--11-blue" in readme_es
-        or "Verificado-2026--10--03-blue" in readme_es
-        or "Verificado-2026--09--30-blue" in readme_es
-    )
 
 
 def test_visual_showcase_screenshots_embedded() -> None:
@@ -744,17 +723,6 @@ def test_contributing_urls_in_pyproject_and_readme() -> None:
     assert "Contributing-Guidelines" in readme_en
     assert "Mitwirken-Leitfaden" in readme_de
     assert "Contribuir-Gu%C3%ADa" in readme_es
-
-
-def test_readme_test_count_badges_parity() -> None:
-    """Verify that Pytest test count badges are synchronized to 444 passed across all 3 READMEs."""
-    readme_en = (PROJECT_ROOT / "README.md").read_text(encoding="utf-8")
-    readme_de = (PROJECT_ROOT / "README.de.md").read_text(encoding="utf-8")
-    readme_es = (PROJECT_ROOT / "README.es.md").read_text(encoding="utf-8")
-
-    assert "tests-444%20passed%20%7C%20100%25" in readme_en, "README.md test badge not 444 passed"
-    assert "tests-444%20gr%C3%BCn%20%7C%20100%25" in readme_de, "README.de.md test badge not 444 grün"
-    assert "tests-444%20pasados%20%7C%20100%25" in readme_es, "README.es.md test badge not 444 pasados"
 
 
 def test_changelog_recent_pfad_b_2026_10_11_entry() -> None:

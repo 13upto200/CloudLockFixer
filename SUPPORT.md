@@ -5,7 +5,7 @@
 - GitHub Issues & Bugtracker: <https://github.com/file-bricks/CloudLockFixer/issues>
 - Dokumentation & Quellcode: <https://github.com/file-bricks/CloudLockFixer#readme>
 - Sicherheitsrelevante Schwachstellen bitte vertraulich über GitHubs **Security Advisories** melden: <https://github.com/file-bricks/CloudLockFixer/security/advisories>
-- Allgemeine Anfragen & Kontakt: `info@file-bricks.org`
+- Allgemeine Anfragen & Kontakt: `kontakt@lukas-geiger-ai.de`
 
 ### Hilfreiche Angaben für Fehlerberichte
 
@@ -22,7 +22,7 @@
 - GitHub Issues & Bug Tracker: <https://github.com/file-bricks/CloudLockFixer/issues>
 - Documentation & Source Code: <https://github.com/file-bricks/CloudLockFixer#readme>
 - Security vulnerabilities should be reported confidentially via GitHub **Security Advisories**: <https://github.com/file-bricks/CloudLockFixer/security/advisories>
-- General contact: `info@file-bricks.org`
+- General contact: `kontakt@lukas-geiger-ai.de`
 
 ### Helpful information for bug reports
 
