@@ -66,7 +66,7 @@ ailed_permanent. | **Resiliencia de estado:** Los orígenes faltantes sin destin
 | INV-TRIM-07 | Tratamiento defensivo de origen y solo lectura | Los atributos de solo lectura se retiran defensivamente antes del borrado; los cambios de solo mayúsculas/minúsculas se gestionan con seguridad. | **Limpieza del sistema de archivos:** Protege contra restos bloqueados de solo lectura y estados intermedios corruptos. |
 | INV-PLAT-08 | Fundación multiplataforma | Lógica central y de directorio de datos multiplataforma compatible con Windows, Linux (autostart XDG) y macOS (LaunchAgents). | **Paridad de plataforma:** La cola central y el worker se ejecutan limpiamente en los principales sistemas operativos de escritorio. |
 | INV-DOCS-09 | Documentación simétrica y trilingüe | Paridad de documentación en inglés (README.md), alemán (README.de.md) y español (README.es.md) respaldada por llms.txt. | **Transparencia arquitectónica:** Directrices operativas completas accesibles tanto para desarrolladores humanos como para agentes de codificación autónomos. |
-| INV-SLA-10 | Gobernanza de código abierto y SLA | Licencia MIT, rastreador público de problemas en GitHub y SLA de seguridad comprometido. | **Compromiso de seguridad:** SLA de respuesta inicial de 48 horas y compromiso de triaje de 5 días hábiles documentados en SECURITY.md. |
+| INV-SLA-10 | Gobernanza de código abierto y SLA | Licencia MIT, rastreador público de problemas en GitHub y objetivos de respuesta de seguridad. | **Objetivo de seguridad:** respuesta inicial en 48 horas y triaje en 5 días hábiles como objetivo, documentado en SECURITY.md. |
 
 ---
 
